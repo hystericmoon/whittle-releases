@@ -98,7 +98,7 @@
       <div class="screens reveal" role="tablist" aria-label="Screens">
         <button role="tab" aria-selected="true" aria-controls="screen-shot" data-shot="overview" data-note="Everything on one glass page: what's ready to clean, your disk, the Trash, your last cleanup, and live CPU, memory, network and battery.">Overview</button>
         <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="smart-scan" data-note="One scan through caches, logs, crash reports and developer junk. Safe items are ticked; the rest are yours to decide.">Smart Scan</button>
-        <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="large-old" data-note="Your biggest and oldest files, only suggested. Nothing in Documents, Desktop, Pictures, Movies or Music is ever ticked for you.">Large &amp; old files</button>
+        <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="large-old" data-note="Big files, old installers, and inactive project build folders. Nothing in Documents, Desktop, Pictures, Movies or Music is ever ticked for you.">Large &amp; old files</button>
         <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="space-lens" data-note="A map of what takes up space. Open a folder to look inside, then move single files you don't need.">Space Lens</button>
         <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="duplicates" data-note="Files with exactly the same contents, checked again just before they move. At least one copy always stays.">Duplicates</button>
         <button role="tab" aria-selected="false" aria-controls="screen-shot" data-shot="uninstaller" data-note="Remove an app with the settings and caches it left behind, found by its bundle ID.">Uninstaller</button>
@@ -119,7 +119,7 @@
     <div class="menubar-intro">
       <div>
         <h2 id="menubar-title" class="reveal">Your Mac, from the menu bar</h2>
-        <p class="reveal">Turn on the monitors you want. Each one can sit in the menu bar on its own, and Whittle only measures while something is showing.</p>
+        <p class="reveal">Turn on the monitors you want. Combine them in one Whittle menu bar item or give each its own spot; Whittle only measures while something is showing.</p>
       </div>
       <picture class="menubar-shot reveal">
         <source media="(prefers-color-scheme: dark)" srcset="img/menu-bar-dark.png">
@@ -140,7 +140,7 @@
       </div>
       <div class="band" style="--band: var(--mint)">
         <p class="band-text">Show network in the menu bar.</p>
-        <p class="band-more">Download and upload speed, interfaces and addresses.</p>
+        <p class="band-more">Download and upload speed, plus the apps currently online.</p>
         <button class="switch" role="switch" aria-checked="false" aria-label="Show network in the menu bar" data-ui><span></span></button>
       </div>
       <div class="band" style="--band: var(--olive)">
@@ -203,7 +203,7 @@
     <div class="group reveal">
       <p class="group-name">System junk, ticked when safe</p>
       <ul>
-        <li><i class="dot dot-safe"></i><span>App caches</span><em>~/Library/Caches</em></li>
+        <li><i class="dot dot-safe"></i><span>App caches</span><em>Caches, app support &amp; containers</em></li>
         <li><i class="dot dot-safe"></i><span>Logs</span><em>~/Library/Logs</em></li>
         <li><i class="dot dot-safe"></i><span>Crash reports</span><em>~/Library/Logs/DiagnosticReports</em></li>
         <li><i class="dot dot-safe"></i><span>Mail downloads</span><em>Mail’s attachment folder</em></li>
@@ -219,14 +219,15 @@
         <li><i class="dot dot-safe"></i><span>Device support</span><em>iOS, watchOS, tvOS, visionOS</em></li>
         <li><i class="dot dot-safe"></i><span>SwiftUI previews</span><em>Xcode/UserData/Previews</em></li>
         <li><i class="dot dot-safe"></i><span>Simulator caches</span><em>CoreSimulator/Caches</em></li>
-        <li><i class="dot dot-safe"></i><span>npm and Gradle caches</span><em>~/.npm · ~/.gradle</em></li>
+        <li><i class="dot dot-safe"></i><span>Package &amp; test caches</span><em>npm, Gradle, Cargo, Maven, Go, CocoaPods, Pub, Playwright</em></li>
       </ul>
     </div>
 
     <div class="group reveal">
       <p class="group-name">Only what you pick</p>
       <ul>
-        <li><i class="dot dot-pick"></i><span>Large and old files</span><em>suggested, never ticked</em></li>
+        <li><i class="dot dot-pick"></i><span>Large files, old installers &amp; project builds</span><em>suggested, never ticked</em></li>
+        <li><i class="dot dot-pick"></i><span>AI model caches</span><em>Ollama, Hugging Face, LM Studio</em></li>
         <li><i class="dot dot-pick"></i><span>Duplicates</span><em>one copy always stays</em></li>
         <li><i class="dot dot-pick"></i><span>Similar photos</span><em>one per group stays</em></li>
         <li><i class="dot dot-pick"></i><span>Apps and their leftovers</span><em>found by bundle ID</em></li>

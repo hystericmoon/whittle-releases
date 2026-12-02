@@ -71,7 +71,7 @@ const note = document.getElementById("screen-note");
 const alts = {
   "overview": "Whittle's Overview screen with demo data: 15.63 GB ready to clean, Macintosh HD with 120 GB available, and live CPU, memory and network.",
   "smart-scan": "Smart Scan results: user caches and logs with sizes, nine items ticked, and a button to move 15.63 GB to the Trash.",
-  "large-old": "Large and old files: macOS Installer.dmg 13 GB, Trip 2019.mov 8.2 GB and others, listed by size and last opened date, none ticked.",
+  "large-old": "Large and old files: macOS Installer.dmg 13 GB, Trip 2019.mov 8.2 GB and others, with tabs for Files and Project builds, none ticked.",
   "space-lens": "Space Lens: a tile map of the home folder, Movies 182 GB, Library 96 GB, Pictures 64 GB, with a size list beside it.",
   "duplicates": "Duplicates: Wedding.mov in three places and Taxes 2024.pdf in two, with one copy ticked and the rest kept.",
   "uninstaller": "Uninstaller: Slack selected, with its cache, settings and saved window state ticked, and its app data marked Check first.",

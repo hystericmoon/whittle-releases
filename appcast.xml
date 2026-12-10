@@ -3,6 +3,14 @@
     <channel>
         <title>Whittle</title>
         <item>
+            <title>0.3.3</title>
+            <pubDate>Thu, 10 Dec 2026 10:04:10 +0700</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/hystericmoon/whittle-releases/releases/download/v0.3.3/Whittle-0.3.3.dmg" length="5913493" type="application/octet-stream" sparkle:edSignature="47E7PQwOcIN2ICjlbEfULtQVqW24ZPPlDUIPzuNwnOECFq+KdDGYtuvwzDlcFpTYwmJFdFyzGkkSJcOZfo3VCg=="/>
+        </item>
+        <item>
             <title>0.3.2</title>
             <pubDate>Thu, 03 Dec 2026 16:48:49 +0700</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/hystericmoon/whittle-releases/releases/download/v0.3.1/Whittle-0.3.1.dmg" length="5527998" type="application/octet-stream" sparkle:edSignature="vvz2vhQvJocCDP6sq8LehVkTPgNNf/F1crnokl6N0rW2Q0E/RPMKSGPVKA9/SrJReoblT7yOfKKNB+b9InixCQ=="/>
-        </item>
-        <item>
-            <title>0.3.0</title>
-            <pubDate>Wed, 02 Dec 2026 12:24:14 +0700</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/hystericmoon/whittle-releases/releases/download/v0.3.0/Whittle-0.3.0.dmg" length="5525381" type="application/octet-stream" sparkle:edSignature="CtxrY09gUc6wsozvHeEI/ckCCTRA/wbO4UtZthWxMP4uchAvmQdkMO9CONj39746d6GLSur85z80JrIy13jXBA=="/>
         </item>
     </channel>
 </rss>
